@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Công Cụ Học Tập: Pomodoro & MCQ</title>
+    <style>
+        body { font-family: Arial, sans-serif; display: flex; padding: 20px; gap: 20px; }
+        .pomodoro-box, .mcq-box { border: 1px solid #ccc; padding: 20px; border-radius: 8px; flex: 1; }
+        .timer { font-size: 48px; font-weight: bold; text-align: center; margin: 20px 0; }
+        button { padding: 10px 20px; margin: 5px; cursor: pointer; }
+        .option { display: block; width: 100%; margin: 10px 0; padding: 10px; text-align: left; }
+        #explanation { margin-top: 20px; padding: 15px; background-color: #f9f9f9; display: none; }
+        .affiliate-link { color: #d9534f; font-weight: bold; }
+    </style>
+</head>
+<body>
+
+    <div class="pomodoro-box">
+        <h2>Đồng hồ Pomodoro</h2>
+        <div class="timer" id="time-display">25:00</div>
+        <div style="text-align: center;">
+            <button onclick="startTimer()">Bắt đầu</button>
+            <button onclick="resetTimer()">Đặt lại</button>
+        </div>
+    </div>
+
+    <div class="mcq-box">
+        <h2>Luyện Tập Trắc Nghiệm</h2>
+        <div id="question-container">
+            <h3 id="question-text">Đang tải câu hỏi...</h3>
+            <div id="options-container"></div>
+        </div>
+        <div id="explanation"></div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
